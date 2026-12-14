@@ -772,8 +772,8 @@
               },
               "correct": false,
               "explanation": {
-                "de": "Copilot sendet nie selbst.",
-                "en": "Copilot never sends by itself."
+                "de": "Copilot sendet nicht ohne deine Bestätigung.",
+                "en": "Copilot does not send without your confirmation."
               }
             },
             {
@@ -1037,8 +1037,8 @@
           "id": "x-think",
           "difficulty": "advanced",
           "question": {
-            "de": "Für welche Aufgabe lohnt sich «Think Deeper» am ehesten?",
-            "en": "For which task is “Think Deeper” most worthwhile?"
+            "de": "Für welche Aufgabe lohnt sich «Tiefere Analyse» am ehesten?",
+            "en": "For which task is “Deeper analysis” most worthwhile?"
           },
           "options": [
             {
@@ -1049,8 +1049,8 @@
               },
               "correct": false,
               "explanation": {
-                "de": "Dafür reicht Auto oder Quick Response.",
-                "en": "Auto or Quick Response is enough for that."
+                "de": "Dafür reicht Auto oder Schnelle Antwort.",
+                "en": "Auto or Quick response is enough for that."
               }
             },
             {
@@ -1846,8 +1846,8 @@
               },
               "correct": false,
               "explanation": {
-                "de": "Copilot sendet nie selbst.",
-                "en": "Copilot never sends by itself."
+                "de": "Copilot sendet nicht ohne deine Bestätigung.",
+                "en": "Copilot does not send without your confirmation."
               }
             },
             {
@@ -2130,8 +2130,8 @@
             {
               "id": "a",
               "text": {
-                "de": "Über das Copilot-Symbol unten rechts im Dokument oder im Menüband «Start»",
-                "en": "Via the Copilot icon at the bottom right of the document or in the “Home” ribbon"
+                "de": "Über den Copilot-Knopf unten rechts im Dokument (je nach Ansicht auch im Menüband «Start»)",
+                "en": "Via the Copilot button at the bottom right of the document (depending on the view also in the “Home” ribbon)"
               },
               "correct": true,
               "explanation": {
@@ -2195,13 +2195,13 @@
             {
               "id": "a",
               "text": {
-                "de": "Copilot kann direkt damit arbeiten, umwandeln musst du sie nicht",
-                "en": "Copilot can work with it directly; you do not need to convert it"
+                "de": "Du speicherst sie zuerst als .xlsx und arbeitest dann damit",
+                "en": "You first save it as .xlsx and then work with it"
               },
               "correct": true,
               "explanation": {
-                "de": "Richtig.",
-                "en": "Right."
+                "de": "Richtig. Copilot in Excel unterstützt .xlsx, .xlsb und .xlsm, nicht .csv.",
+                "en": "Right. Copilot in Excel supports .xlsx, .xlsb and .xlsm, not .csv."
               }
             },
             {
@@ -2212,20 +2212,20 @@
               },
               "correct": false,
               "explanation": {
-                "de": "Das alte Format hilft nicht.",
-                "en": "The old format does not help."
+                "de": "Auch .xls wird nicht unterstützt.",
+                "en": "The .xls format is not supported either."
               }
             },
             {
               "id": "c",
               "text": {
-                "de": "Mit .csv-Dateien funktioniert Copilot in Excel überhaupt nicht, nur mit .xlsx",
-                "en": "Copilot in Excel does not work with .csv files at all, only with .xlsx"
+                "de": "Copilot kann .csv-Dateien direkt öffnen und auswerten",
+                "en": "Copilot can open and analyse .csv files directly"
               },
               "correct": false,
               "explanation": {
-                "de": "Doch, das funktioniert.",
-                "en": "It does work."
+                "de": "Nein, .csv wird nicht unterstützt. Erst als .xlsx speichern.",
+                "en": "No, .csv is not supported. Save as .xlsx first."
               }
             },
             {
@@ -2377,8 +2377,8 @@
               },
               "correct": false,
               "explanation": {
-                "de": "Laut Test geht es auch ohne.",
-                "en": "According to the test it works without it."
+                "de": "Es geht auch ohne, AutoSpeichern ist aber eine Empfehlung.",
+                "en": "It also works without it, but AutoSave is a recommendation."
               }
             },
             {
@@ -2396,13 +2396,13 @@
             {
               "id": "c",
               "text": {
-                "de": "Nur bei .csv-Dateien, bei .xlsx nicht",
-                "en": "Only for .csv files, not for .xlsx"
+                "de": "Nur bei .xls-Dateien, bei .xlsx nicht",
+                "en": "Only for .xls files, not for .xlsx"
               },
               "correct": false,
               "explanation": {
-                "de": "Für beide gilt dasselbe.",
-                "en": "The same applies to both."
+                "de": "Die Dateiformate hängen nicht daran. .xls wird nicht unterstützt.",
+                "en": "File formats do not depend on it. .xls is not supported."
               }
             },
             {
