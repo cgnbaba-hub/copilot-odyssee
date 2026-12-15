@@ -6,6 +6,7 @@
   "version": "1.1.0",
   "owner": "copilot-team",
   "status": "draft",
+  "license": "premium",
   "reviewedAt": "2026-11-02",
   "reviewIntervalDays": 180,
   "title": {
@@ -27,7 +28,7 @@
         "en": "Never read 200 messages again"
       },
       "body": {
-        "de": "In Chats und Kanälen öffnest du Copilot über das **Copilot-Symbol** oben im Chat. Typische Fragen:\n- «Was habe ich in den letzten 7 Tagen verpasst?»\n- «Welche Entscheidungen wurden getroffen?»\n- «Gibt es Fragen oder Aufgaben an mich?»\n\nCopilot nutzt dabei nur den Chat, den du gerade offen hast. Prüfe wichtige Punkte in den Originalnachrichten nach.\n\nAuch beim **Schreiben** hilft Copilot: Er formuliert deine Nachricht im Eingabefeld um, zum Beispiel kürzer oder freundlicher.",
+        "de": "**Voraussetzung: Premium.** Die Copilot-Chat-App in Teams geht auch ohne Lizenz (mit Webwissen), Copilot in Chats und Kanälen nur mit Premium. In Chats und Kanälen öffnest du Copilot über das **Copilot-Symbol** oben im Chat. Typische Fragen:\n- «Was habe ich in den letzten 7 Tagen verpasst?»\n- «Welche Entscheidungen wurden getroffen?»\n- «Gibt es Fragen oder Aufgaben an mich?»\n\nCopilot nutzt dabei nur den Chat, den du gerade offen hast. Prüfe wichtige Punkte in den Originalnachrichten nach.\n\nAuch beim **Schreiben** hilft Copilot: Er formuliert deine Nachricht im Eingabefeld um, zum Beispiel kürzer oder freundlicher.",
         "en": "In chats and channels you open Copilot via the **Copilot icon** at the top of the chat. Typical questions:\n- “What did I miss in the last 7 days?”\n- “Which decisions were made?”\n- “Are there any questions or tasks for me?”\n\nCopilot only uses the chat you currently have open. Check important points in the original messages.\n\nCopilot also helps with **writing**: it rephrases your message in the input box, for example shorter or friendlier."
       }
     },
