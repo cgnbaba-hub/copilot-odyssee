@@ -72,8 +72,8 @@
           },
           "correct": false,
           "explanation": {
-            "de": "Copilot führt keine Kundengespräche für dich. Vorbereiten ja, führen nein.",
-            "en": "Copilot does not hold customer conversations for you. Preparing, yes; holding, no."
+            "de": "Copilot führt das Kundengespräch nicht für dich und hört nicht live mit, um zu antworten. Vorbereiten ja, führen nein.",
+            "en": "Copilot does not hold the customer conversation for you and does not listen in live to answer. Preparing, yes; holding, no."
           }
         },
         {

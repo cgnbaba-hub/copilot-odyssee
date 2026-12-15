@@ -85,8 +85,8 @@
           },
           "correct": false,
           "explanation": {
-            "de": "Copilot sendet nie selbst. Du entscheidest und klickst auf «Senden».",
-            "en": "Copilot never sends on its own. You decide and click “Send”."
+            "de": "Copilot sendet nicht ohne deine Bestätigung. Du entscheidest und klickst auf «Senden».",
+            "en": "Copilot does not send without your confirmation. You decide and click “Send”."
           }
         }
       ]

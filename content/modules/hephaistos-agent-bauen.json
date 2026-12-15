@@ -17,7 +17,7 @@
     "en": "Create an agent for a recurring task with instructions and knowledge, and share it with your team."
   },
   "estimatedMinutes": 12,
-  "notes": "Neuer Inhalt. Stand Oktober 2026: Einfache Agenten erstellt man direkt in Copilot mit Copilot Studio Lite (früher Agent Builder): Name, Beschreibung, Anweisungen, Wissensquellen, Startvorschläge, Teilen. Ob das für Basic freigeschaltet ist, legt die IT fest. Knopfnamen bewusst allgemein. Praxistest 2.11.2026: Agent Builder mit Basic fast gleich, aber ohne Arbeitsinhalte (Mails, Dateien) als Wissen.",
+  "notes": "Neuer Inhalt. Stand Oktober 2026: Einfache Agenten erstellt man direkt in Copilot mit dem Agent Builder (der Name «Copilot Studio Lite» ist unbelegt und wird nicht verwendet): Name, Beschreibung, Anweisungen, Wissensquellen, Startvorschläge, Teilen. Ob das für Basic freigeschaltet ist, legt die IT fest. Knopfnamen bewusst allgemein. Praxistest 2.11.2026: Agent Builder mit Basic fast gleich, aber ohne Arbeitsinhalte (Mails, Dateien) als Wissen.",
   "blocks": [
     {
       "type": "briefing",
