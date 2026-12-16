@@ -49,8 +49,8 @@
           },
           "correct": false,
           "explanation": {
-            "de": "Dafür reicht der Chat. Cowork kostet pro Aufgabe.",
-            "en": "The chat is enough for that. Cowork costs per task."
+            "de": "Dafür reicht der Chat. Cowork rechnet nach Verbrauch ab (Copilot Credits), das lohnt sich für grössere Aufgaben.",
+            "en": "The chat is enough for that. Cowork is billed by usage (Copilot Credits), which pays off for larger tasks."
           }
         },
         {

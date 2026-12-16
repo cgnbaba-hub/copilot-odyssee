@@ -349,8 +349,8 @@
         "en": "What are agents and where do I find them?"
       },
       "answer": {
-        "de": "Ein Agent ist ein Copilot mit einer festen Aufgabe, zum Beispiel für ein Handbuch oder eine Recherche. Du findest Agenten in Copilot links unter **«Agents»**.\n- **Researcher** und **Analyst** gibt es mit Premium.\n- Welche weiteren Agenten du siehst und ob du selbst welche bauen kannst, legt das Unternehmen fest. Mit Basic gehen Agenten, die mit öffentlichen Webseiten arbeiten. Mails, Chats und Dateien als Wissen brauchen Premium.\n\nMehr dazu in der Schmiede des Hephaistos.",
-        "en": "An agent is a Copilot with a fixed job, for example for a handbook or research. You find agents in Copilot on the left under **“Agents”**.\n- **Researcher** and **Analyst** come with Premium.\n- Which other agents you see and whether you can build your own is decided by the company. With Basic, agents that work with public websites are possible. Emails, chats and files as knowledge need Premium.\n\nMore on this at the Forge of Hephaestus."
+        "de": "Ein Agent ist ein Copilot mit einer festen Aufgabe, zum Beispiel für ein Handbuch oder eine Recherche. Du findest Agenten in Copilot links unter **«Agents»**.\n- **Researcher** und **Analyst** gibt es mit Premium.\n- Welche weiteren Agenten du siehst und ob du selbst welche bauen kannst, legt das Unternehmen fest. Mit Basic gehen Agenten, die mit öffentlichen Webseiten arbeiten, wenn die IT die nutzungsabhängige Abrechnung (Copilot Credits) aktiviert hat. Mails, Chats und Dateien als Wissen brauchen Premium.\n\nMehr dazu in der Schmiede des Hephaistos.",
+        "en": "An agent is a Copilot with a fixed job, for example for a handbook or research. You find agents in Copilot on the left under **“Agents”**.\n- **Researcher** and **Analyst** come with Premium.\n- Which other agents you see and whether you can build your own is decided by the company. With Basic, agents that work with public websites are possible if IT has enabled pay-as-you-go billing (Copilot Credits). Emails, chats and files as knowledge need Premium.\n\nMore on this at the Forge of Hephaestus."
       }
     },
     {
