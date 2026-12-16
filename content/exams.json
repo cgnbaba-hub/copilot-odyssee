@@ -772,8 +772,8 @@
               },
               "correct": false,
               "explanation": {
-                "de": "Copilot sendet nie selbst.",
-                "en": "Copilot never sends by itself."
+                "de": "Copilot sendet nicht ohne deine Bestätigung. Gesendet wird erst, wenn du selbst auf «Senden» klickst.",
+                "en": "Copilot does not send without your confirmation. It is only sent once you click “Send” yourself."
               }
             },
             {
@@ -1846,8 +1846,8 @@
               },
               "correct": false,
               "explanation": {
-                "de": "Copilot sendet nie selbst.",
-                "en": "Copilot never sends by itself."
+                "de": "Copilot sendet nicht ohne deine Bestätigung. Gesendet wird erst, wenn du selbst auf «Senden» klickst.",
+                "en": "Copilot does not send without your confirmation. It is only sent once you click “Send” yourself."
               }
             },
             {

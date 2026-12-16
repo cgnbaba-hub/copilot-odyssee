@@ -72,8 +72,8 @@
           },
           "correct": false,
           "explanation": {
-            "de": "Nein. Die Regeln eurer KI-Richtlinie und der Datenschutz gelten unverändert weiter.",
-            "en": "No. The rules of your AI policy and data protection still apply unchanged."
+            "de": "Nein. Die Regeln eurer KI-Richtlinie gelten weiter, auch mit der neuen App.",
+            "en": "No. The rules of your AI policy still apply, also with the new app."
           }
         },
         {
