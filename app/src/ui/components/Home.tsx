@@ -101,6 +101,45 @@ function CompassDone(): React.ReactElement {
   );
 }
 
+/** The compass course at a glance: how far, how long, and the next open stage. */
+function CompassCard(): React.ReactElement {
+  const game = useGame();
+  const { strings, t, navigate } = game;
+  const compass = compassProgress(game);
+  if (compass.total === 0) return <></>;
+  const percent = Math.round((compass.done / compass.total) * 100);
+  return (
+    <section className={styles.compassCard} aria-labelledby="od-compass-card">
+      <h2 id="od-compass-card" className={styles.compassCardTitle}>
+        ✧ {strings.termCompass}
+      </h2>
+      <p className={styles.compassCardMeta}>
+        {format(strings.compassCardCount, { done: compass.done, total: compass.total })} · {format(strings.aboutMinutes, { minutes: compass.minutes })}
+      </p>
+      <div
+        className={styles.compassCardBar}
+        role="progressbar"
+        aria-valuemin={0}
+        aria-valuemax={compass.total}
+        aria-valuenow={compass.done}
+        aria-label={format(strings.compassCardCount, { done: compass.done, total: compass.total })}
+      >
+        <span style={{ width: percent + '%' }} />
+      </div>
+      {compass.next ? (
+        <p className={styles.compassCardNext}>
+          {strings.compassCardNext}{' '}
+          <button type="button" className={styles.compassCardLink} onClick={() => navigate({ name: 'module', moduleId: compass.next!.module.id })}>
+            {t(compass.next.module.title)}
+          </button>
+        </p>
+      ) : (
+        <p className={styles.compassCardNext}>{strings.compassCardDone}</p>
+      )}
+    </section>
+  );
+}
+
 /** The one stage to do next, as a ticket with a big button. */
 function NextTicket(): React.ReactElement {
   const game = useGame();
@@ -194,6 +233,7 @@ export function Home(): React.ReactElement {
       <ReviewInvite />
       {/* The next step comes first, so it is in view without scrolling. */}
       <NextTicket />
+      <CompassCard />
       <StayOnCourse />
       <NewsCard />
       <div className={game.regatta ? `${styles.viewSwitch} ${styles.viewSwitchFour}` : styles.viewSwitch} role="group" aria-label={strings.viewLabel} data-tour="view">

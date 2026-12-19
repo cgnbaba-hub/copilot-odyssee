@@ -89,6 +89,8 @@ export interface CompassProgress {
   done: number;
   total: number;
   minutes: number;
+  /** The first compass stage not completed yet, in route order; none when all are done. */
+  next?: { island: Island; module: LearningModule };
 }
 
 export function compassProgress(game: Game): CompassProgress {
@@ -96,7 +98,8 @@ export function compassProgress(game: Game): CompassProgress {
   return {
     done: stages.filter((s) => moduleStatus(game.player, s.module) === 'completed').length,
     total: stages.length,
-    minutes: stages.reduce((sum, s) => sum + s.module.estimatedMinutes, 0)
+    minutes: stages.reduce((sum, s) => sum + s.module.estimatedMinutes, 0),
+    next: stages.filter((s) => moduleStatus(game.player, s.module) !== 'completed')[0]
   };
 }
 

@@ -659,6 +659,9 @@ const de = {
   compassDoneText:
     'Du hast die {count} wichtigsten Etappen hinter dir und kennst jetzt das Wesentliche. Ab hier reist du, wohin du Lust hast: Jede weitere Insel bringt dich deinem Abzeichen näher.',
   compassDoneButton: 'Weiter reisen',
+  compassCardCount: '{done} von {total} Etappen abgeschlossen',
+  compassCardNext: 'Als Nächstes:',
+  compassCardDone: 'Geschafft: Du hast alle Etappen des Kompass-Kurses abgeschlossen.',
   viewRegatta: 'Regatta',
   regattaNew: 'Neu',
   regattaTitle: 'Regatta',
@@ -1430,6 +1433,9 @@ const en: Strings = {
   compassDoneText:
     'You have the {count} most important stages behind you and now know the essentials. From here you travel wherever you like: every further island brings you closer to your badge.',
   compassDoneButton: 'Travel on',
+  compassCardCount: '{done} of {total} stages completed',
+  compassCardNext: 'Up next:',
+  compassCardDone: 'Done: you have completed all stages of the compass course.',
   viewRegatta: 'Regatta',
   regattaNew: 'New',
   regattaTitle: 'Regatta',
