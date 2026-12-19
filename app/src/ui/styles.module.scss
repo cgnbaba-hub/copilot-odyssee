@@ -9681,3 +9681,49 @@ $grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width=
     border-radius: 10px;
   }
 }
+
+// Compass course card on the start screen
+.compassCard {
+  display: grid;
+  gap: 8px;
+  padding: 14px 18px;
+  background: #fff3c4;
+  border: 3px solid $ink;
+  border-radius: 20px;
+}
+
+.compassCardTitle {
+  margin: 0;
+  font-family: var(--od-font-display);
+  font-size: 18px;
+}
+
+.compassCardMeta,
+.compassCardNext {
+  margin: 0;
+}
+
+.compassCardBar {
+  height: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid $ink;
+  border-radius: 999px;
+
+  span {
+    display: block;
+    height: 100%;
+    background: $sun;
+  }
+}
+
+.compassCardLink {
+  padding: 0;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 800;
+  text-decoration: underline;
+  cursor: pointer;
+}
