@@ -2,6 +2,7 @@ import * as React from 'react';
 
 import { modulesOfIsland, sortedIslands } from '../../core/content/bundle';
 import { badgeStatuses } from '../../core/progress/badges';
+import { activeWeeks, weekStreak } from '../../core/progress/habit';
 import { moduleStatus } from '../../core/progress/state';
 import { earnedSouvenirs, passportStamps, SOUVENIR_IDS } from '../../core/progress/achievements';
 import { formatDate, formatNumber } from '../format';
@@ -9,6 +10,7 @@ import { format } from '../i18n/strings';
 import { useGame } from '../GameContext';
 import { mrzName } from '../passportLine';
 import { islandMinutes } from '../progressHelpers';
+import { streakLine } from '../streakLine';
 import styles from '../styles.module.scss';
 import { BadgesSection } from './Badges';
 import { Legend, TermTip } from './Legend';
@@ -57,6 +59,7 @@ export function Passport(props: { stamp?: string }): React.ReactElement {
   React.useEffect(() => {
     if (freshRef.current && freshRef.current.scrollIntoView) freshRef.current.scrollIntoView({ block: 'center' });
   }, [fresh]);
+  const streakText = streakLine(strings, weekStreak(player, new Date()), activeWeeks(player).length > 0);
   const stagesDone = Object.keys(player.modules).filter((id) => player.modules[id].completed > 0).length;
   // Islands with at least one stage done or started, but no stamp yet.
   const underway = islands
@@ -112,6 +115,8 @@ export function Passport(props: { stamp?: string }): React.ReactElement {
             <dd>{stagesDone}</dd>
             <dt>{strings.statsUseCases}</dt>
             <dd>{player.useCases.length}</dd>
+            <dt>{strings.passportStreak}</dt>
+            <dd>{streakText}</dd>
           </dl>
           <div className={styles.passportRank}>
             <span className={styles.passportRankBar} aria-hidden="true">

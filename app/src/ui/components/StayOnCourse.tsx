@@ -6,6 +6,7 @@ import { saveFile } from '../download';
 import { useGame } from '../GameContext';
 import { format } from '../i18n/strings';
 import styles from '../styles.module.scss';
+import { streakLine } from '../streakLine';
 
 const WORKDAYS = [0, 1, 2, 3, 4];
 const LENGTHS = [15, 30];
@@ -26,10 +27,7 @@ export function StayOnCourse(): React.ReactElement {
 
   const streak = weekStreak(player, new Date());
   const days = strings.planDays.split(',');
-  const streakText =
-    streak.weeks === 0
-      ? strings.streakNone
-      : `${streak.weeks === 1 ? strings.streakOne : format(strings.streakMany, { weeks: streak.weeks })} · ${streak.thisWeek ? strings.streakThisWeekDone : strings.streakThisWeekOpen}`;
+  const streakText = streakLine(strings, streak, true);
 
   const download = (): void => {
     const ics = buildIcs({
