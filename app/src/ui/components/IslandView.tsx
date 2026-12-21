@@ -1,6 +1,7 @@
 import * as React from 'react';
 
 import { findIsland, moduleLicense, modulesOfIsland, sortedIslands } from '../../core/content/bundle';
+import { changedSinceCompletion } from '../../core/content/news';
 import { examFor, examOpen, examPassed } from '../../core/progress/exam';
 import { moduleStatus } from '../../core/progress/state';
 import { BlockKindIcon, blockKindNames } from '../blockKinds';
@@ -189,6 +190,7 @@ export function IslandView(props: { islandId: string }): React.ReactElement {
                       </button>
                       <span>{format(strings.aboutMinutes, { minutes: m.estimatedMinutes })}</span>
                       {status === 'inProgress' && <span>{strings.statusInProgress}</span>}
+                      {isDone && changedSinceCompletion(m, player, new Date()) && <span className={styles.chipChanged}>{strings.stageChangedBadge}</span>}
                       {m.license && m.license !== island.license && <LicenseChip license={moduleLicense(content, m)} />}
                     </p>
                   </div>

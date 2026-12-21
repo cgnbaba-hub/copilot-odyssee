@@ -9727,3 +9727,16 @@ $grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width=
   text-decoration: underline;
   cursor: pointer;
 }
+
+/* Hinweis «seit deinem Abschluss geändert» an einer Etappe */
+.chipChanged {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 9px;
+  background: #eef4fa;
+  border: 1.5px solid #9db8d3;
+  border-radius: 999px;
+  color: $ink;
+  font-size: 12px;
+  font-weight: 700;
+}
