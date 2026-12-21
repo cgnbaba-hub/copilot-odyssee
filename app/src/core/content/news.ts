@@ -57,6 +57,18 @@ export function newsFor(content: ContentBundle, state: PlayerState, filter: Cont
   return items.sort((a, b) => (a.change.date < b.change.date ? 1 : a.change.date > b.change.date ? -1 : a.module.order - b.module.order));
 }
 
+/**
+ * True when the player completed the stage and it was changed after that day.
+ * Independent of what the player has put aside as news. No completion date, no hint.
+ */
+export function changedSinceCompletion(module: LearningModule, state: PlayerState, now: Date): boolean {
+  const completedAt = getModule(state, module.id).firstCompletedAt;
+  if (!completedAt) return false;
+  const completedDay = day(new Date(completedAt));
+  const today = day(now);
+  return (module.changes || []).some((c) => c.date > completedDay && c.date <= today);
+}
+
 /** The day to store once the player has seen the news. */
 export function newsSeenDay(now: Date): string {
   return day(now);

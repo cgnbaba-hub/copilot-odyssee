@@ -1,6 +1,6 @@
 import { initialState, PlayerState } from '../progress/state';
-import { newsFor } from './news';
-import { ContentBundle, ModuleChange } from './types';
+import { changedSinceCompletion, newsFor } from './news';
+import { ContentBundle, LearningModule, ModuleChange } from './types';
 
 const text = (de: string): { de: string; en: string } => ({ de, en: de });
 const module = (id: string, changes?: ModuleChange[], status = 'active'): unknown => ({ id, island: 'a', order: 1, status, title: text(id), changes, blocks: [] });
@@ -49,6 +49,34 @@ describe('newsFor', () => {
   it('does not call a stage changed for someone who completed it afterwards', () => {
     const items = newsFor(content, player({ ohne: '2026-10-01', geaendert: '2026-11-09' }), { showDrafts: false }, now);
     expect(items.filter((i) => i.module.id === 'geaendert')[0].completedBefore).toBe(false);
+  });
+
+  describe('changedSinceCompletion', () => {
+    const find = (id: string): LearningModule => (content.modules as LearningModule[]).filter((m) => m.id === id)[0];
+
+    it('is true for a completed stage changed afterwards', () => {
+      expect(changedSinceCompletion(find('geaendert'), player({ geaendert: '2026-10-01' }), now)).toBe(true);
+    });
+
+    it('is false for a completed stage not changed afterwards', () => {
+      expect(changedSinceCompletion(find('geaendert'), player({ geaendert: '2026-11-09' }), now)).toBe(false);
+      expect(changedSinceCompletion(find('ohne'), player({ ohne: '2026-10-01' }), now)).toBe(false);
+    });
+
+    it('is false for an open stage that was changed', () => {
+      expect(changedSinceCompletion(find('geaendert'), player({}), now)).toBe(false);
+    });
+
+    it('is false without a completion date, and ignores changes dated in the future', () => {
+      const state = player({});
+      state.modules.geaendert = { started: 1, completed: 1, inProgress: false };
+      expect(changedSinceCompletion(find('geaendert'), state, now)).toBe(false);
+      expect(changedSinceCompletion(find('morgen'), player({ morgen: '2026-10-01' }), now)).toBe(false);
+    });
+
+    it('still counts after the news was put aside', () => {
+      expect(changedSinceCompletion(find('geaendert'), player({ geaendert: '2026-10-01' }, '2026-11-11'), now)).toBe(true);
+    });
   });
 
   it('includes drafts only where drafts are shown', () => {
