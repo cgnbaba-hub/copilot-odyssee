@@ -217,6 +217,7 @@ export function App(props: AppProps): React.ReactElement {
     showDrafts: props.showDrafts,
     reviewIntervals: props.reviewIntervals || REVIEW_INTERVALS,
     feedback: props.feedback,
+    openFeedback: () => setFeedbackOpen(true),
     pinboard: props.pinboard,
     regatta,
     userName: props.userName,

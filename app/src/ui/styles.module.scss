@@ -9740,3 +9740,19 @@ $grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width=
   font-size: 12px;
   font-weight: 700;
 }
+
+// Feedback invitation on the done screen of a stage
+.doneFeedback {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  margin-top: 16px;
+  color: $ink;
+
+  p {
+    margin: 0;
+    font-weight: 600;
+  }
+}
