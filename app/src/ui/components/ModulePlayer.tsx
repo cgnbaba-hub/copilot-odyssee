@@ -227,6 +227,14 @@ export function ModulePlayer(props: { moduleId: string }): React.ReactElement {
             {strings.backToOverview}
           </button>
         </div>
+        {game.openFeedback && (
+          <div className={styles.doneFeedback}>
+            <p>{strings.feedbackPrompt}</p>
+            <button type="button" className={styles.button} onClick={game.openFeedback}>
+              💬 {strings.feedbackOpen}
+            </button>
+          </div>
+        )}
       </div>
     );
   }

@@ -39,6 +39,8 @@ export interface Game {
   reviewIntervals: number[];
   /** Where reports go, e.g. «Stimmt das noch?»; missing without the feedback list. */
   feedback?: FeedbackSender;
+  /** Opens the feedback form for the current screen, e.g. from the done screen of a stage. */
+  openFeedback?: () => void;
   /** Shared prompts; missing while the board's lists are not set up. */
   pinboard?: PinboardSource;
   /** The comparison between areas and crews; missing while its list is not set up. */
